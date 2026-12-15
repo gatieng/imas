@@ -289,6 +289,15 @@ a.card:hover .h3 { color: var(--c-petrol); }
 .site-footer__legal a { white-space: nowrap; color: var(--c-body); }
 .site-footer__legal a:hover { color: var(--c-petrol); }
 
+/* Negative footer on petrol (Dark V1). Text #d3e6e4 on #165760 = 6.32:1, white = 8.18:1 */
+.site-footer--dark { background: var(--c-petrol); border-top-color: transparent; color: var(--c-on-dark); }
+.site-footer--dark .site-footer__h { color: #fff; }
+.site-footer--dark ul a, .site-footer--dark .site-footer__legal a { color: var(--c-on-dark); }
+.site-footer--dark ul a:hover, .site-footer--dark .site-footer__legal a:hover { color: #fff; }
+.site-footer--dark .site-footer__bottom { border-top-color: rgba(255, 255, 255, .16); }
+.site-footer--dark :focus-visible { outline-color: #fff; }
+.site-footer--dark ::selection { background: rgba(255, 255, 255, .2); color: #fff; }
+
 /* ---------- Contact ---------- */
 .contact-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 48px; align-items: start; }
 @media (max-width: 960px) { .contact-grid { grid-template-columns: minmax(0, 1fr); } }
