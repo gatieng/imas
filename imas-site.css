@@ -206,7 +206,7 @@ a.card:hover .h3 { color: var(--c-petrol); }
 .phero__figure img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; border-radius: var(--r-panel); box-shadow: var(--sh-photo); }
 
 .crumbs { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 40px; font-size: 13.5px; font-weight: 500; color: var(--c-body); }
-.crumbs a { color: var(--c-body); }
+.crumbs a { display: inline-flex; align-items: center; min-height: 24px; color: var(--c-body); }
 .crumbs a:hover { color: var(--c-orange-h); }
 .crumbs__sep { color: var(--c-mist); }
 .crumbs [aria-current] { color: var(--c-petrol); font-weight: 600; }
@@ -356,6 +356,32 @@ a.card:hover .h3 { color: var(--c-petrol); }
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, .28), inset 0 -1px 0 rgba(0, 0, 0, .12), 0 1px 2px rgba(0, 0, 0, .18), 0 12px 24px -10px rgba(232, 67, 29, .65); }
 .ms-ico::after { content: ""; position: absolute; inset: 0; border-radius: inherit; background: radial-gradient(80% 60% at 30% 0%, rgba(255, 255, 255, .14), transparent 70%); pointer-events: none; }
 .ms-col .ms-ico .icon { position: relative; z-index: 1; margin: 0; font-size: 24px; color: #fff; }
+
+/* ---------- Motion (restrained; transform + opacity only) ----------
+   - .reveal is added by assets/js/site.js to content below the fold only,
+     so nothing is ever hidden without JavaScript.
+   - Everything here sits inside prefers-reduced-motion: no-preference. */
+@media (prefers-reduced-motion: no-preference) {
+  .reveal { opacity: 0; transform: translate3d(0, 18px, 0); transition: opacity .6s var(--ease), transform .8s var(--ease); transition-delay: var(--reveal-delay, 0ms); }
+  .reveal.is-in, .reveal:focus-within { opacity: 1; transform: none; }
+
+  /* Hero: text rises into place on load. The h1 moves without fading so the
+     largest text paint (LCP on small screens) is never delayed. */
+  .js .hero .eyebrow, .js .hero .lead, .js .hero .btn-row, .js .phero__text > * { animation: imas-rise .8s var(--ease) both; }
+  .js .hero .h1, .js .phero__text > .h1 { animation: imas-rise-soft .8s var(--ease) both; }
+  .js .hero .h1 { animation-delay: 60ms; }
+  .js .hero .lead, .js .phero__text > :nth-child(3) { animation-delay: 120ms; }
+  .js .hero .btn-row { animation-delay: 180ms; }
+  .js .phero__text > :nth-child(2) { animation-delay: 60ms; }
+  .js .hero__chip { animation: imas-rise 1s var(--ease) 320ms both; }
+
+  /* Mobile menu opens with a short fade/slide */
+  .js .site-header.is-open .site-nav { animation: imas-menu .28s var(--ease) both; }
+}
+@keyframes imas-rise { from { opacity: 0; transform: translate3d(0, 14px, 0); } to { opacity: 1; transform: none; } }
+@keyframes imas-rise-soft { from { transform: translate3d(0, 10px, 0); } to { transform: none; } }
+@keyframes imas-menu { from { opacity: 0; transform: translate3d(0, -6px, 0); } to { opacity: 1; transform: none; } }
+@media print { .reveal { opacity: 1 !important; transform: none !important; } }
 
 /* ---------- Homepage variant switcher (review tool — remove at go-live) ---------- */
 .variant-switch { position: fixed; right: 20px; bottom: 20px; z-index: 100; display: flex; align-items: center; gap: 4px; padding: 6px; background: rgba(255, 255, 255, .92); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); border: 1px solid rgba(22, 87, 96, .14); border-radius: 999px; box-shadow: 0 12px 32px -12px rgba(22, 87, 96, .35); font: 500 13px/1 var(--fb, sans-serif); }
