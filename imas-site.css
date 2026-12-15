@@ -201,7 +201,7 @@ a.card:hover .h3 { color: var(--c-petrol); }
 .hero__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); gap: 72px; align-items: center; }
 .hero__visual { position: relative; justify-self: center; width: 100%; max-width: 420px; }
 .hero .h1 { font-size: clamp(44px, 5.6vw, 66px); }
-@media (min-width: 1024px) { .hero__grid > :first-child { padding-left: 48px; } }
+@media (min-width: 1100px) { .hero__grid > :first-child { padding-left: 96px; } }
 .hero__photo { width: 100%; display: block; object-fit: cover; border-radius: var(--r-panel); }
 .hero__chip { position: absolute; border-radius: var(--r-card); box-shadow: var(--sh-photo); }
 
