@@ -125,6 +125,12 @@ main:focus { outline: none; }
 /* WCAG 1.4.3: white on orange is 4.0:1, so primary labels are set as large text (>= 18.66px bold) */
 .btn--primary, .btn--primary.btn--sm, .btn--primary.btn--md { font-size: 19px; font-weight: 700; letter-spacing: -.005em; }
 .btn-row { display: flex; gap: 12px; flex-wrap: wrap; }
+/* Home page: buttons 20% smaller (designer request, 15 Dec 2026) */
+.page--home .btn { gap: 6.4px; font-size: 12.8px; line-height: 16px; padding: 12px 20.8px; }
+.page--home .btn--sm { font-size: 12px; padding: 8px 14.4px; }
+.page--home .btn--md { font-size: 12px; padding: 8.8px 16px; }
+.page--home .btn--primary, .page--home .btn--primary.btn--sm, .page--home .btn--primary.btn--md { font-size: 15.2px; }
+.page--home .btn-row { gap: 9.6px; }
 
 .link-arrow { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; font-size: 15px; font-weight: 600; color: var(--c-teal-ink); }
 .link-arrow > span { display: inline-block; transition: transform .25s var(--ease); }
