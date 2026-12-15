@@ -63,7 +63,7 @@
 html { scroll-behavior: smooth; scroll-padding-top: 96px; }
 body { margin: 0; background: #fff; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; text-rendering: optimizeLegibility; font-kerning: normal; }
 *, *::before, *::after { box-sizing: border-box; }
-img { max-width: 100%; }
+img { max-width: 100%; height: auto; }
 h1, h2, h3 { text-wrap: balance; }
 p, li { text-wrap: pretty; }
 ::selection { background: var(--c-tag); color: var(--c-petrol); }
