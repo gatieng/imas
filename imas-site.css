@@ -25,8 +25,8 @@
   --c-mist: #83bab5;
   --c-orange: #e8431d;
   --c-orange-h: #c5391a;
-  --c-orange-btn: #c5391a;   /* button fill: white text 5.28:1 (brand orange is 4.0:1) */
-  --c-orange-btn-h: #a93015; /* button hover: 6.7:1 */
+  --c-orange-btn: #d73e1c;   /* button fill: white text 4.57:1, between brand orange (4.0:1) and #c5391a */
+  --c-orange-btn-h: #c5391a; /* button hover: 5.28:1 */
   --c-teal-ink: #207b80;   /* teal for text: 4.99:1 on white, 4.66:1 on tint (brand teal stays for icons/fills) */
   --c-tint: #f3f8f8;
   --c-tag: #e3f0ef;
