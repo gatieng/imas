@@ -4,26 +4,30 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>IMAS — Contact us</title>
-<link rel="stylesheet" href="styles.css">
+<meta name="description" content="Contact IMAS, information security services in Windhof (Luxembourg) and Watermael-Boitsfort (Belgium), by form or at contact@imas.eu.">
+<!-- Preview site: keep it out of search engines so it never competes with www.imas.eu. Remove at go-live (see README). -->
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="IMAS">
+<meta property="og:title" content="IMAS — Contact us">
+<meta property="og:description" content="Contact IMAS, information security services in Windhof (Luxembourg) and Watermael-Boitsfort (Belgium), by form or at contact@imas.eu.">
+<meta name="theme-color" content="#165760">
+<link rel="icon" href="assets/logo/favicon.png" type="image/png" sizes="128x128">
+<link rel="apple-touch-icon" href="assets/logo/favicon.png">
+<link rel="preload" href="assets/fonts/raleway-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/be-vietnam-pro-400-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="imas-site.css">
-<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
-<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/light/style.css">
-<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/thin/style.css">
-<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/duotone/style.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
-<link rel="stylesheet" href="https://unpkg.com/lucide-static@0.460.0/font/lucide.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,200..300,0,0">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Raleway:wght@100;300;700;800&family=Be+Vietnam+Pro:wght@400;500;600&family=Barlow:wght@100;300;500;600;700&family=Roboto:wght@400;500;700&display=swap">
+<script>document.documentElement.classList.add('js')</script>
+<script src="assets/js/site.js" defer></script>
 </head>
 <body>
-<div class="page" style="--fh:&#x27;Raleway&#x27;, sans-serif;--fb:&#x27;Be Vietnam Pro&#x27;, sans-serif;--hw:800;--hw2:700;--ls:-0.02em">
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="page">
 <header class="site-header" data-screen-label="Header">
   <div class="site-header__in">
     <a href="index.html" class="site-logo" aria-label="IMAS — Home"><img src="assets/logo/imas-logo-horizontal.png" alt="IMAS"></a>
-    <input type="checkbox" id="nav-open" class="nav-check" aria-label="Open menu">
-    <label for="nav-open" class="nav-toggle" aria-hidden="true"><span></span><span></span><span></span></label>
-    <nav class="site-nav" aria-label="Main">
+    <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav"><span class="nav-toggle__bar"></span><span class="nav-toggle__bar"></span><span class="nav-toggle__bar"></span><span class="visually-hidden">Menu</span></button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
       <a href="index.html" class="site-nav__link">Home</a>
       <a href="index.html#services" class="site-nav__link">Services</a>
       <a href="about-us.html" class="site-nav__link">About us</a>
@@ -31,6 +35,7 @@
     </nav>
   </div>
 </header>
+<main id="main" tabindex="-1">
 
 <section class="phero" style="padding-bottom:var(--section)" data-screen-label="Get in touch">
   <div class="wrap">
@@ -45,14 +50,14 @@
           <div class="field"><label for="f-phone">Phone number</label><input id="f-phone" name="phone" type="tel" autocomplete="tel"></div>
           <div class="field"><label for="f-company">Company</label><input id="f-company" name="company" type="text" autocomplete="organization"></div>
           <div class="field field--full"><label for="f-msg">Message</label><textarea id="f-msg" name="message" required="required"></textarea></div>
-          <div class="field field--full field--check"><input id="f-terms" name="terms" type="checkbox" required="required"><label for="f-terms">I agree to the <a href="#">Terms of Use</a> and <a href="#">Privacy Policy</a>.</label></div>
+          <div class="field field--full field--check"><input id="f-terms" name="terms" type="checkbox" required="required"><label for="f-terms">I agree to the <a href="https://www.imas.eu/terms-conditions/">Terms of Use</a> and <a href="https://www.imas.eu/privacy-policy/">Privacy Policy</a>.</label></div>
           <div class="form__foot"><button type="submit" class="btn btn--primary">Send message</button></div>
         </form>
       </div>
       <aside class="contact-aside">
         <img src="https://www.imas.eu/wp-content/uploads/2025/01/Flux-Contact-Hero-Image.webp" alt="" class="contact-aside__img">
         <div class="card c-office">
-          <i class="icon ph-light ph-envelope-simple" aria-hidden="true"></i>
+          <svg class="icon" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M224,50H32a6,6,0,0,0-6,6V192a14,14,0,0,0,14,14H216a14,14,0,0,0,14-14V56A6,6,0,0,0,224,50ZM208.58,62,128,135.86,47.42,62ZM216,194H40a2,2,0,0,1-2-2V69.64l86,78.78a6,6,0,0,0,8.1,0L218,69.64V192A2,2,0,0,1,216,194Z"/></svg>
           <h2 class="h3">Our Email</h2>
           <a href="mailto:contact@imas.eu" style="font-size:15.5px">contact@imas.eu</a>
         </div>
@@ -61,6 +66,8 @@
   </div>
 </section>
 
+</main>
+
 <footer class="site-footer" data-screen-label="Footer">
   <div class="wrap site-footer__top">
     <div class="site-footer__brand">
@@ -68,7 +75,7 @@
       <p>Information security services</p>
     </div>
     <div>
-      <div class="site-footer__h">Company</div>
+      <h2 class="site-footer__h">Company</h2>
       <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="about-us.html">About us</a></li>
@@ -77,7 +84,7 @@
       </ul>
     </div>
     <div>
-      <div class="site-footer__h">Services</div>
+      <h2 class="site-footer__h">Services</h2>
       <ul>
         <li><a href="index.html#grc">Governance, Risk and Compliance</a></li>
         <li><a href="index.html#iam">Identity and Access Management</a></li>
@@ -87,13 +94,13 @@
       </ul>
     </div>
     <div>
-      <div class="site-footer__h">Luxembourg</div>
+      <h2 class="site-footer__h">Luxembourg</h2>
       <address>3 rue de l’industrie<br>L-8399 Windhof</address>
-      <div class="site-footer__h">Belgium</div>
+      <h2 class="site-footer__h">Belgium</h2>
       <address>Chaussée De La Hulpe, 185<br>1170 Watermael-Boitsfort</address>
     </div>
     <div>
-      <div class="site-footer__h">Contact</div>
+      <h2 class="site-footer__h">Contact</h2>
       <ul>
         <li><a href="mailto:contact@imas.eu">contact@imas.eu</a></li>
         <li><a href="https://www.linkedin.com/company/imas-eu/">LinkedIn</a></li>
@@ -102,7 +109,7 @@
   </div>
   <div class="wrap site-footer__bottom">
     <span>© 2026 IMAS</span>
-    <div class="site-footer__legal"><a href="#">Privacy Policy</a><a href="#">Cookies Settings</a><a href="#">Terms &amp; Conditions</a></div>
+    <div class="site-footer__legal"><a href="https://www.imas.eu/privacy-policy/">Privacy Policy</a><a href="https://www.imas.eu/cookies-settings">Cookies Settings</a><a href="https://www.imas.eu/terms-conditions/">Terms &amp; Conditions</a></div>
   </div>
 </footer>
 </div>

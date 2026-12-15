@@ -3,27 +3,31 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>IMAS — Identity is the new perimeter (dark variant)</title>
-<link rel="stylesheet" href="styles.css">
+<title>IMAS — Identity is the new perimeter</title>
+<meta name="description" content="IMAS, information security services in Luxembourg and Belgium: identity and access management, governance, risk and compliance, offensive and defensive security, application security.">
+<!-- Preview site: keep it out of search engines so it never competes with www.imas.eu. Remove at go-live (see README). -->
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="IMAS">
+<meta property="og:title" content="IMAS — Identity is the new perimeter">
+<meta property="og:description" content="IMAS, information security services in Luxembourg and Belgium: identity and access management, governance, risk and compliance, offensive and defensive security, application security.">
+<meta name="theme-color" content="#165760">
+<link rel="icon" href="assets/logo/favicon.png" type="image/png" sizes="128x128">
+<link rel="apple-touch-icon" href="assets/logo/favicon.png">
+<link rel="preload" href="assets/fonts/raleway-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/be-vietnam-pro-400-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="imas-site.css">
-<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
-<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/light/style.css">
-<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/thin/style.css">
-<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/duotone/style.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
-<link rel="stylesheet" href="https://unpkg.com/lucide-static@0.460.0/font/lucide.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,200..300,0,0">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Raleway:wght@100;300;700;800&family=Be+Vietnam+Pro:wght@400;500;600&family=Barlow:wght@100;300;500;600;700&family=Roboto:wght@400;500;700&display=swap">
+<script>document.documentElement.classList.add('js')</script>
+<script src="assets/js/site.js" defer></script>
 </head>
 <body>
-<div class="page" style="--fh:&#x27;Raleway&#x27;, sans-serif;--fb:&#x27;Be Vietnam Pro&#x27;, sans-serif;--hw:800;--hw2:700;--ls:-0.02em">
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="page">
 <header class="site-header" data-screen-label="Header">
   <div class="site-header__in">
     <a href="index.html" class="site-logo" aria-label="IMAS — Home"><img src="assets/logo/imas-logo-horizontal.png" alt="IMAS"></a>
-    <input type="checkbox" id="nav-open" class="nav-check" aria-label="Open menu">
-    <label for="nav-open" class="nav-toggle" aria-hidden="true"><span></span><span></span><span></span></label>
-    <nav class="site-nav" aria-label="Main">
+    <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav"><span class="nav-toggle__bar"></span><span class="nav-toggle__bar"></span><span class="nav-toggle__bar"></span><span class="visually-hidden">Menu</span></button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
       <a href="index.html" class="site-nav__link is-current" aria-current="page">Home</a>
       <a href="#services" class="site-nav__link">Services</a>
       <a href="about-us.html" class="site-nav__link">About us</a>
@@ -31,6 +35,7 @@
     </nav>
   </div>
 </header>
+<main id="main" tabindex="-1">
 
 <section class="hero" data-screen-label="Hero">
   <div class="wrap hero__grid">
@@ -57,28 +62,28 @@
       <p class="lead">Streamline your security: effortless Identity Management,<br><span style="white-space:nowrap">robust Access Control</span></p>
     </div>
     <div class="ms-cols">
-      
+
         <div class="ms-col">
-          <span class="ms-ico" aria-hidden="true"><i class="icon ph ph-identification-card"></i></span>
+          <span class="ms-ico" aria-hidden="true"><svg class="icon" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M200,112a8,8,0,0,1-8,8H152a8,8,0,0,1,0-16h40A8,8,0,0,1,200,112Zm-8,24H152a8,8,0,0,0,0,16h40a8,8,0,0,0,0-16Zm40-80V200a16,16,0,0,1-16,16H40a16,16,0,0,1-16-16V56A16,16,0,0,1,40,40H216A16,16,0,0,1,232,56ZM216,200V56H40V200H216Zm-80.26-34a8,8,0,1,1-15.5,4c-2.63-10.26-13.06-18-24.25-18s-21.61,7.74-24.25,18a8,8,0,1,1-15.5-4,39.84,39.84,0,0,1,17.19-23.34,32,32,0,1,1,45.12,0A39.76,39.76,0,0,1,135.75,166ZM96,136a16,16,0,1,0-16-16A16,16,0,0,0,96,136Z"/></svg></span>
           <h3 class="h3">Identity</h3>
           <div class="ms-col__lead">Easily manage Digital Identity.</div>
           <p>Create, update, and revoke user identities and access from a unified open directory platform.</p>
         </div>
-      
+
         <div class="ms-col">
-          <span class="ms-ico" aria-hidden="true"><i class="icon ph ph-squares-four"></i></span>
+          <span class="ms-ico" aria-hidden="true"><svg class="icon" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M104,40H56A16,16,0,0,0,40,56v48a16,16,0,0,0,16,16h48a16,16,0,0,0,16-16V56A16,16,0,0,0,104,40Zm0,64H56V56h48v48Zm96-64H152a16,16,0,0,0-16,16v48a16,16,0,0,0,16,16h48a16,16,0,0,0,16-16V56A16,16,0,0,0,200,40Zm0,64H152V56h48v48Zm-96,32H56a16,16,0,0,0-16,16v48a16,16,0,0,0,16,16h48a16,16,0,0,0,16-16V152A16,16,0,0,0,104,136Zm0,64H56V152h48v48Zm96-64H152a16,16,0,0,0-16,16v48a16,16,0,0,0,16,16h48a16,16,0,0,0,16-16V152A16,16,0,0,0,200,136Zm0,64H152V152h48v48Z"/></svg></span>
           <h3 class="h3">Management</h3>
           <div class="ms-col__lead">Manage everything from one platform.</div>
           <p>Devices, users, assets, enrollments, on- and off-boarding.</p>
         </div>
-      
+
         <div class="ms-col">
-          <span class="ms-ico" aria-hidden="true"><i class="icon ph ph-shield-check"></i></span>
+          <span class="ms-ico" aria-hidden="true"><svg class="icon" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M208,40H48A16,16,0,0,0,32,56v56c0,52.72,25.52,84.67,46.93,102.19,23.06,18.86,46,25.26,47,25.53a8,8,0,0,0,4.2,0c1-.27,23.91-6.67,47-25.53C198.48,196.67,224,164.72,224,112V56A16,16,0,0,0,208,40Zm0,72c0,37.07-13.66,67.16-40.6,89.42A129.3,129.3,0,0,1,128,223.62a128.25,128.25,0,0,1-38.92-21.81C61.82,179.51,48,149.3,48,112l0-56,160,0ZM82.34,141.66a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35a8,8,0,0,1,11.32,11.32l-56,56a8,8,0,0,1-11.32,0Z"/></svg></span>
           <h3 class="h3">Security</h3>
           <div class="ms-col__lead">Zero Trust principle.</div>
           <p>It means “trust nothing, verify everything,” securing each access to protect data and platforms.</p>
         </div>
-      
+
     </div>
   </div>
 </section>
@@ -90,42 +95,42 @@
       <p class="lead">Mastering the digital frontier: rising to the Cyber Security challenge</p>
     </div>
     <div class="grid grid--5">
-      
+
         <div class="card card--line c-num">
           <span class="c-num__n">1.</span>
           <h3 class="h3">Regulations</h3>
           <p>Governance Risk &amp; Compliance aligns business goals with IT and regulations.</p>
           <a href="#grc" class="link-arrow">Our services <span aria-hidden="true">→</span></a>
         </div>
-      
+
         <div class="card card--line c-num">
           <span class="c-num__n">2.</span>
           <h3 class="h3">Users</h3>
           <p>Manage user identities, control access, and enforce security policies.</p>
           <a href="#iam" class="link-arrow">Our services <span aria-hidden="true">→</span></a>
         </div>
-      
+
         <div class="card card--line c-num">
           <span class="c-num__n">3.</span>
           <h3 class="h3">Threats</h3>
           <p>Delivers threat detection with Red Teaming, Pentesting, and Threat Intelligence.</p>
           <a href="#offensive" class="link-arrow">Our services <span aria-hidden="true">→</span></a>
         </div>
-      
+
         <div class="card card--line c-num">
           <span class="c-num__n">4.</span>
           <h3 class="h3">Technologies</h3>
           <p>Protect systems, networks, and data from cyber threats.</p>
           <a href="#defensive" class="link-arrow">Our services <span aria-hidden="true">→</span></a>
         </div>
-      
+
         <div class="card card--line c-num">
           <span class="c-num__n">5.</span>
           <h3 class="h3">Applications</h3>
           <p>Protect all your applications from threats.</p>
           <a href="#appsec" class="link-arrow">Our services <span aria-hidden="true">→</span></a>
         </div>
-      
+
     </div>
   </div>
 </section>
@@ -140,7 +145,7 @@
       <a href="#grc" class="btn btn--ghost btn--md">All regulations</a>
     </div>
     <div class="grid grid--3w">
-      
+
         <div class="card card--raised c-media">
           <img src="assets/illustrations/governance.jpg" alt="" class="c-media__img">
           <div class="c-media__body">
@@ -149,7 +154,7 @@
             <p>Governance establishes policies, procedures and controls to guide the organization.</p>
           </div>
         </div>
-      
+
         <div class="card card--raised c-media">
           <img src="assets/illustrations/risk.jpg" alt="" class="c-media__img">
           <div class="c-media__body">
@@ -158,7 +163,7 @@
             <p>Risk management identifies, evaluates and mitigates risk to protect assets.</p>
           </div>
         </div>
-      
+
         <div class="card card--raised c-media">
           <img src="assets/illustrations/compliance.jpg" alt="" class="c-media__img">
           <div class="c-media__body">
@@ -167,7 +172,7 @@
             <p>Compliance ensures adherence to internal policies, laws and regulations.</p>
           </div>
         </div>
-      
+
         <div class="card card--raised c-media">
           <img src="assets/illustrations/security-awareness.jpg" alt="" class="c-media__img">
           <div class="c-media__body">
@@ -176,7 +181,7 @@
             <p>A program designed to educate employees about the security practices and protocols that protect an organization’s information systems and sensitive data.</p>
           </div>
         </div>
-      
+
         <div class="card card--raised c-media">
           <img src="assets/illustrations/incident-response.jpg" alt="" class="c-media__img">
           <div class="c-media__body">
@@ -185,7 +190,7 @@
             <p>Creating a structured approach to handling cybersecurity incidents, such as data breaches, malware attacks, or insider threats.</p>
           </div>
         </div>
-      
+
         <div class="card card--raised c-media">
           <img src="assets/illustrations/audit.jpg" alt="" class="c-media__img">
           <div class="c-media__body">
@@ -194,7 +199,7 @@
             <p>Internal audit provides assurance that GRC processes are effective and efficient.</p>
           </div>
         </div>
-      
+
     </div>
   </div>
 </section>
@@ -209,43 +214,43 @@
       </div>
     </div>
     <div class="grid grid--3w" style="gap:44px 40px">
-      
-        <div class="c-feature" style="padding:0;grid-template-columns:40px 1fr;gap:8px 20px">
-          <div class="c-feature__ico" style="width:40px;height:38px;justify-content:flex-start;align-items:flex-start"><i class="icon ph-light ph-users-three" aria-hidden="true" style="font-size:38px;line-height:1;color:#238589"></i></div>
+
+        <div class="c-feature c-feature--bare">
+          <div class="c-feature__ico"><svg class="icon" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M243.6,148.8a6,6,0,0,1-8.4-1.2A53.58,53.58,0,0,0,192,126a6,6,0,0,1,0-12,26,26,0,1,0-25.18-32.5,6,6,0,0,1-11.62-3,38,38,0,1,1,59.91,39.63A65.69,65.69,0,0,1,244.8,140.4,6,6,0,0,1,243.6,148.8ZM189.19,213a6,6,0,0,1-2.19,8.2,5.9,5.9,0,0,1-3,.81,6,6,0,0,1-5.2-3,59,59,0,0,0-101.62,0,6,6,0,1,1-10.38-6A70.1,70.1,0,0,1,103,182.55a46,46,0,1,1,50.1,0A70.1,70.1,0,0,1,189.19,213ZM128,178a34,34,0,1,0-34-34A34,34,0,0,0,128,178ZM70,120a6,6,0,0,0-6-6A26,26,0,1,1,89.18,81.49a6,6,0,1,0,11.62-3,38,38,0,1,0-59.91,39.63A65.69,65.69,0,0,0,11.2,140.4a6,6,0,1,0,9.6,7.2A53.58,53.58,0,0,1,64,126,6,6,0,0,0,70,120Z"/></svg></div>
           <h3 class="h3">Workforce Access</h3>
           <p>Manage MFA &amp; Passwordless authentication for any user, on-premises or in the cloud.</p>
         </div>
-      
-        <div class="c-feature" style="padding:0;grid-template-columns:40px 1fr;gap:8px 20px">
-          <div class="c-feature__ico" style="width:40px;height:38px;justify-content:flex-start;align-items:flex-start"><i class="icon ph-light ph-lock-key" aria-hidden="true" style="font-size:38px;line-height:1;color:#238589"></i></div>
+
+        <div class="c-feature c-feature--bare">
+          <div class="c-feature__ico"><svg class="icon" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M208,82H174V56a46,46,0,0,0-92,0V82H48A14,14,0,0,0,34,96V208a14,14,0,0,0,14,14H208a14,14,0,0,0,14-14V96A14,14,0,0,0,208,82ZM94,56a34,34,0,0,1,68,0V82H94ZM210,208a2,2,0,0,1-2,2H48a2,2,0,0,1-2-2V96a2,2,0,0,1,2-2H208a2,2,0,0,1,2,2Zm-82-94a26,26,0,0,0-6,51.29V184a6,6,0,0,0,12,0V165.29A26,26,0,0,0,128,114Zm0,40a14,14,0,1,1,14-14A14,14,0,0,1,128,154Z"/></svg></div>
           <h3 class="h3">Privileged Access</h3>
           <p>Manage MFA &amp; Passwordless authentication for Windows, Unix and Linux with fine-grained access controls.</p>
         </div>
-      
-        <div class="c-feature" style="padding:0;grid-template-columns:40px 1fr;gap:8px 20px">
-          <div class="c-feature__ico" style="width:40px;height:38px;justify-content:flex-start;align-items:flex-start"><i class="icon ph-light ph-wifi-high" aria-hidden="true" style="font-size:38px;line-height:1;color:#238589"></i></div>
+
+        <div class="c-feature c-feature--bare">
+          <div class="c-feature__ico"><svg class="icon" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M138,204a10,10,0,1,1-10-10A10,10,0,0,1,138,204ZM235.81,88.55a170,170,0,0,0-215.62,0,6,6,0,1,0,7.62,9.27,158,158,0,0,1,200.38,0,6,6,0,1,0,7.62-9.27Zm-32.08,35.79a122,122,0,0,0-151.46,0,6,6,0,0,0,7.46,9.41,110,110,0,0,1,136.54,0A6,6,0,0,0,200,135a6,6,0,0,0,3.73-10.7Zm-32.2,35.81a74,74,0,0,0-87.06,0,6,6,0,0,0,7.06,9.7,62,62,0,0,1,72.94,0,6,6,0,0,0,8.38-1.32A6,6,0,0,0,171.53,160.15Z"/></svg></div>
           <h3 class="h3">Network Access</h3>
           <p>Manage MFA for wired and wireless networks, enforcing Zero Trust Access policies.</p>
         </div>
-      
-        <div class="c-feature" style="padding:0;grid-template-columns:40px 1fr;gap:8px 20px">
-          <div class="c-feature__ico" style="width:40px;height:38px;justify-content:flex-start;align-items:flex-start"><i class="icon ph-light ph-identification-card" aria-hidden="true" style="font-size:38px;line-height:1;color:#238589"></i></div>
+
+        <div class="c-feature c-feature--bare">
+          <div class="c-feature__ico"><svg class="icon" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M198,112a6,6,0,0,1-6,6H152a6,6,0,0,1,0-12h40A6,6,0,0,1,198,112Zm-6,26H152a6,6,0,0,0,0,12h40a6,6,0,0,0,0-12Zm38-82V200a14,14,0,0,1-14,14H40a14,14,0,0,1-14-14V56A14,14,0,0,1,40,42H216A14,14,0,0,1,230,56Zm-12,0a2,2,0,0,0-2-2H40a2,2,0,0,0-2,2V200a2,2,0,0,0,2,2H216a2,2,0,0,0,2-2ZM133.81,166.51a6,6,0,0,1-11.62,3C119.34,158.38,108.08,150,96,150s-23.33,8.38-26.19,19.5a6,6,0,0,1-11.62-3A38,38,0,0,1,76.78,143a30,30,0,1,1,38.45,0A38,38,0,0,1,133.81,166.51ZM96,138a18,18,0,1,0-18-18A18,18,0,0,0,96,138Z"/></svg></div>
           <h3 class="h3">Identity Management</h3>
           <p>Orchestrate cross-platform identities in both cloud and on-premises environments.</p>
         </div>
-      
-        <div class="c-feature" style="padding:0;grid-template-columns:40px 1fr;gap:8px 20px">
-          <div class="c-feature__ico" style="width:40px;height:38px;justify-content:flex-start;align-items:flex-start"><i class="icon ph-light ph-fingerprint" aria-hidden="true" style="font-size:38px;line-height:1;color:#238589"></i></div>
+
+        <div class="c-feature c-feature--bare">
+          <div class="c-feature__ico"><svg class="icon" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M70,128a132.68,132.68,0,0,1-14,59.58,6,6,0,0,1-5.38,3.33,6,6,0,0,1-5.36-8.67A120.74,120.74,0,0,0,58,128,69.72,69.72,0,0,1,84.25,73.36a6,6,0,0,1,7.51,9.37A57.73,57.73,0,0,0,70,128Zm58-6a6,6,0,0,0-6,6,186.07,186.07,0,0,1-23.23,90.07,6,6,0,0,0,10.5,5.82A198.14,198.14,0,0,0,134,128,6,6,0,0,0,128,122Zm0-32a38,38,0,0,0-38,38,6,6,0,0,0,12,0,26,26,0,0,1,52,0,216.06,216.06,0,0,1-20.71,92.85A6,6,0,1,0,144.16,226,227.94,227.94,0,0,0,166,128,38,38,0,0,0,128,90Zm0-64A102.11,102.11,0,0,0,26,128a90,90,0,0,1-5.12,30,6,6,0,1,0,11.31,4A101.83,101.83,0,0,0,38,128a90,90,0,0,1,180,0,284.7,284.7,0,0,1-5.33,54.84,6,6,0,0,0,4.72,7.05,6.8,6.8,0,0,0,1.17.11,6,6,0,0,0,5.88-4.84A295.92,295.92,0,0,0,230,128,102.12,102.12,0,0,0,128,26ZM94,154.13a6,6,0,0,0-7.07,4.69,152.82,152.82,0,0,1-17.44,46,6,6,0,0,0,10.4,6,164.77,164.77,0,0,0,18.8-49.65A6,6,0,0,0,94,154.13ZM128,58a70.76,70.76,0,0,0-8.75.54,6,6,0,1,0,1.49,11.91A58,58,0,0,1,186,128a252.27,252.27,0,0,1-1.94,31.26,6,6,0,0,0,5.21,6.69,6.59,6.59,0,0,0,.75,0,6,6,0,0,0,5.95-5.26A266.46,266.46,0,0,0,198,128,70.08,70.08,0,0,0,128,58ZM185.44,186.2a6,6,0,0,0-7.31,4.31c-1.47,5.74-3.18,11.49-5.06,17.09a6,6,0,0,0,11.38,3.82c2-5.88,3.75-11.9,5.3-17.92A6,6,0,0,0,185.44,186.2Z"/></svg></div>
           <h3 class="h3">Identity Verification</h3>
           <p>Automate and secure identity journeys with verified proof-of-possession.</p>
         </div>
-      
-        <div class="c-feature" style="padding:0;grid-template-columns:40px 1fr;gap:8px 20px">
-          <div class="c-feature__ico" style="width:40px;height:38px;justify-content:flex-start;align-items:flex-start"><i class="icon ph-light ph-key" aria-hidden="true" style="font-size:38px;line-height:1;color:#238589"></i></div>
+
+        <div class="c-feature c-feature--bare">
+          <div class="c-feature__ico"><svg class="icon" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M215.15,40.85A78,78,0,0,0,86.2,121.31l-56.1,56.1a13.94,13.94,0,0,0-4.1,9.9V216a14,14,0,0,0,14,14H72a6,6,0,0,0,6-6V206H96a6,6,0,0,0,6-6V182h18a6,6,0,0,0,4.24-1.76l10.45-10.44A77.59,77.59,0,0,0,160,174h.1A78,78,0,0,0,215.15,40.85ZM226,98.16c-1.12,35.16-30.67,63.8-65.88,63.84a65.93,65.93,0,0,1-24.51-4.67,6,6,0,0,0-6.64,1.26L117.51,170H96a6,6,0,0,0-6,6v18H72a6,6,0,0,0-6,6v18H40a2,2,0,0,1-2-2V187.31a2,2,0,0,1,.58-1.41l58.83-58.83a6,6,0,0,0,1.26-6.64A65.61,65.61,0,0,1,94,95.92C94,60.71,122.68,31.16,157.83,30A66,66,0,0,1,226,98.16ZM190,76a10,10,0,1,1-10-10A10,10,0,0,1,190,76Z"/></svg></div>
           <h3 class="h3">Public Key Cryptography</h3>
           <p>Manage public key access and certificate enrollment for users and machines.</p>
         </div>
-      
+
     </div>
   </div>
 </section>
@@ -260,27 +265,27 @@
       </div>
     </div>
     <div class="grid grid--4">
-      
+
         <div class="card card--raised c-tool">
-          <i class="icon ph-light ph-crosshair"></i>
+          <svg class="icon" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M232,122H221.8A94.13,94.13,0,0,0,134,34.2V24a6,6,0,0,0-12,0V34.2A94.13,94.13,0,0,0,34.2,122H24a6,6,0,0,0,0,12H34.2A94.13,94.13,0,0,0,122,221.8V232a6,6,0,0,0,12,0V221.8A94.13,94.13,0,0,0,221.8,134H232a6,6,0,0,0,0-12Zm-98,87.76V200a6,6,0,0,0-12,0v9.76A82.09,82.09,0,0,1,46.24,134H56a6,6,0,0,0,0-12H46.24A82.09,82.09,0,0,1,122,46.24V56a6,6,0,0,0,12,0V46.24A82.09,82.09,0,0,1,209.76,122H200a6,6,0,0,0,0,12h9.76A82.09,82.09,0,0,1,134,209.76ZM128,90a38,38,0,1,0,38,38A38,38,0,0,0,128,90Zm0,64a26,26,0,1,1,26-26A26,26,0,0,1,128,154Z"/></svg>
           <h3 class="h3">Pentesting</h3>
         </div>
-      
+
         <div class="card card--raised c-tool">
-          <i class="icon ph-light ph-magnifying-glass"></i>
+          <svg class="icon" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M228.24,219.76l-51.38-51.38a86.15,86.15,0,1,0-8.48,8.48l51.38,51.38a6,6,0,0,0,8.48-8.48ZM38,112a74,74,0,1,1,74,74A74.09,74.09,0,0,1,38,112Z"/></svg>
           <h3 class="h3">Vulnerability Assessment</h3>
         </div>
-      
+
         <div class="card card--raised c-tool">
-          <i class="icon ph-light ph-binoculars"></i>
+          <svg class="icon" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M233,147.24,191.43,52.6a6,6,0,0,0-1.25-1.83,30,30,0,0,0-42.42,0A6,6,0,0,0,146,55V82H110V55a6,6,0,0,0-1.76-4.25,30,30,0,0,0-42.42,0,6,6,0,0,0-1.25,1.83L23,147.24A46,46,0,1,0,110,168V94h36v74a46,46,0,1,0,87-20.76ZM64,202a34,34,0,1,1,34-34A34,34,0,0,1,64,202Zm0-80a45.77,45.77,0,0,0-18.55,3.92L75.06,58.54A18,18,0,0,1,98,57.71V137A45.89,45.89,0,0,0,64,122Zm94-64.28a18,18,0,0,1,22.94.83l29.61,67.37A45.9,45.9,0,0,0,158,137ZM192,202a34,34,0,1,1,34-34A34,34,0,0,1,192,202Z"/></svg>
           <h3 class="h3">Threat Hunting and Analysis</h3>
         </div>
-      
+
         <div class="card card--raised c-tool">
-          <i class="icon ph-light ph-strategy"></i>
+          <svg class="icon" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M76,154a34,34,0,1,0,34,34A34,34,0,0,0,76,154Zm0,56a22,22,0,1,1,22-22A22,22,0,0,1,76,210ZM43.76,107.76,59.52,92,43.76,76.24a6,6,0,0,1,8.48-8.48L68,83.52,83.76,67.76a6,6,0,0,1,8.48,8.48L76.48,92l15.76,15.76a6,6,0,1,1-8.48,8.48L68,100.48,52.24,116.24a6,6,0,0,1-8.48-8.48Zm184.48,96a6,6,0,1,1-8.48,8.48L204,196.48l-15.76,15.76a6,6,0,0,1-8.48-8.48L195.52,188l-15.76-15.76a6,6,0,0,1,8.48-8.48L204,179.52l15.76-15.76a6,6,0,0,1,8.48,8.48L212.48,188ZM182.55,112.3c-6,21.66-24.55,40.38-45.09,45.52A6.14,6.14,0,0,1,136,158a6,6,0,0,1-1.46-11.82c16.29-4.07,31.62-19.67,36.44-37.09,3.33-12,3.39-30.24-15.22-48.85L150,54.48V80a6,6,0,0,1-12,0V40a6,6,0,0,1,6-6h40a6,6,0,0,1,0,12H158.48l5.76,5.76C182,69.47,188.45,91,182.55,112.3Z"/></svg>
           <h3 class="h3">Red Teaming</h3>
         </div>
-      
+
     </div>
   </div>
 </section>
@@ -295,22 +300,22 @@
       </div>
     </div>
     <div class="grid grid--3">
-      
+
         <a href="#defensive" class="tile" style="background:var(--imas-orange)">
           <img src="assets/shapes/defensive-shield.png" alt="" class="tile__shape">
           <h3 class="tile__t">Perimeter<br>Security</h3>
         </a>
-      
+
         <a href="#defensive" class="tile" style="background:var(--imas-petrol)">
           <img src="assets/shapes/defensive-shield.png" alt="" class="tile__shape">
           <h3 class="tile__t">Endpoint<br>Security</h3>
         </a>
-      
+
         <a href="#defensive" class="tile" style="background:var(--imas-teal)">
           <img src="assets/shapes/defensive-shield.png" alt="" class="tile__shape">
           <h3 class="tile__t">Cloud<br>Security</h3>
         </a>
-      
+
     </div>
   </div>
 </section>
@@ -325,44 +330,44 @@
       </div>
     </div>
     <div class="grid grid--3">
-      
+
         <div class="card c-list">
           <h3 class="h3">Complexity of modern applications</h3>
           <ul class="bullets">
-            
+
               <li><span>Microservices, APIs, third-party integrations</span></li>
-            
+
               <li><span>Rapid development cycles (DevOps vs SecDevOps)</span></li>
-            
+
           </ul>
         </div>
-      
+
         <div class="card c-list">
           <h3 class="h3">Need protection from threats (OWASP Top 10)</h3>
           <ul class="bullets">
-            
+
               <li><span>Injection attacks</span></li>
-            
+
               <li><span>Cross-site scripting (XSS)</span></li>
-            
+
           </ul>
         </div>
-      
+
         <div class="card c-list">
           <h3 class="h3">Secure development tools</h3>
           <ul class="bullets">
-            
+
               <li><span>Secure Software Development Lifecycle (SDLC)</span></li>
-            
+
               <li><span>Static Application Security Testing (SAST)</span></li>
-            
+
               <li><span>Dynamic Application Security Testing (DAST)</span></li>
-            
+
               <li><span>Web Application Firewall (WAF)</span></li>
-            
+
           </ul>
         </div>
-      
+
     </div>
   </div>
 </section>
@@ -377,6 +382,8 @@
   </div>
 </section>
 
+</main>
+
 <footer class="site-footer" data-screen-label="Footer">
   <div class="wrap site-footer__top">
     <div class="site-footer__brand">
@@ -384,7 +391,7 @@
       <p>Information security services</p>
     </div>
     <div>
-      <div class="site-footer__h">Company</div>
+      <h2 class="site-footer__h">Company</h2>
       <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="about-us.html">About us</a></li>
@@ -393,7 +400,7 @@
       </ul>
     </div>
     <div>
-      <div class="site-footer__h">Services</div>
+      <h2 class="site-footer__h">Services</h2>
       <ul>
         <li><a href="#grc">Governance, Risk and Compliance</a></li>
         <li><a href="#iam">Identity and Access Management</a></li>
@@ -403,13 +410,13 @@
       </ul>
     </div>
     <div>
-      <div class="site-footer__h">Luxembourg</div>
+      <h2 class="site-footer__h">Luxembourg</h2>
       <address>3 rue de l’industrie<br>L-8399 Windhof</address>
-      <div class="site-footer__h">Belgium</div>
+      <h2 class="site-footer__h">Belgium</h2>
       <address>Chaussée De La Hulpe, 185<br>1170 Watermael-Boitsfort</address>
     </div>
     <div>
-      <div class="site-footer__h">Contact</div>
+      <h2 class="site-footer__h">Contact</h2>
       <ul>
         <li><a href="mailto:contact@imas.eu">contact@imas.eu</a></li>
         <li><a href="https://www.linkedin.com/company/imas-eu/">LinkedIn</a></li>
@@ -418,17 +425,10 @@
   </div>
   <div class="wrap site-footer__bottom">
     <span>© 2026 IMAS</span>
-    <div class="site-footer__legal"><a href="#">Privacy Policy</a><a href="#">Cookies Settings</a><a href="#">Terms &amp; Conditions</a></div>
+    <div class="site-footer__legal"><a href="https://www.imas.eu/privacy-policy/">Privacy Policy</a><a href="https://www.imas.eu/cookies-settings">Cookies Settings</a><a href="https://www.imas.eu/terms-conditions/">Terms &amp; Conditions</a></div>
   </div>
 </footer>
 </div>
 <nav class="variant-switch" aria-label="Homepage variants"><span>Homepage</span><a href="index.html" aria-current="page">Dark</a><a href="variante-dark-v1.html">Dark V1</a><a href="variante-clean.html">Clean</a></nav>
-<style>
-.variant-switch{position:fixed;right:20px;bottom:20px;z-index:100;display:flex;align-items:center;gap:4px;padding:6px;background:rgba(255,255,255,.92);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border:1px solid rgba(22,87,96,.14);border-radius:999px;box-shadow:0 12px 32px -12px rgba(22,87,96,.35);font:500 13px/1 var(--fb,sans-serif)}
-.variant-switch span{padding:0 8px 0 10px;color:#4b5b60;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
-.variant-switch a{padding:8px 12px;border-radius:999px;color:#165760}
-.variant-switch a:hover{background:#f3f8f8;color:#165760}
-.variant-switch a[aria-current]{background:#165760;color:#fff}
-</style>
 </body>
 </html>
